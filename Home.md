@@ -14,5 +14,5 @@ Currently user's in unity can change mesh vertices only in edit mode that too wi
 
 
 ## Targets for the future
-> Terrain and Pyramid Generation
-> Ability to save shapes locally
+1. Terrain and Pyramid Generation
+2. Ability to save shapes locally
