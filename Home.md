@@ -11,8 +11,9 @@ Currently user's in unity can change mesh vertices only in edit mode that too wi
 ## Types of mesh that can be generated as of now
 1. Quad
 2. Box
-
+3. Pyramid
 
 ## Targets for the future
-1. Terrain and Pyramid Generation
+1. Terrain Generation
 2. Ability to save shapes locally
+3. Buildings Generation
