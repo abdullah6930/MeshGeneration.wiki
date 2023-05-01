@@ -16,4 +16,5 @@ Currently user's in unity can change mesh vertices only in edit mode that too wi
 ## Targets for the future
 1. Terrain Generation
 2. Ability to save shapes locally
-3. Buildings Generation
+3. Ability to change vertex positions of any custom mesh.
+4. Buildings Generation
