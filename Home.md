@@ -9,7 +9,7 @@ Currently user's in unity can change mesh vertices only in edit mode that too wi
 2. Change mesh vertices through game mode with mouse/touch input.
 
 ## Types of mesh that can be generated as of now
-1. Plane
+1. Quad
 2. Box
 
 
