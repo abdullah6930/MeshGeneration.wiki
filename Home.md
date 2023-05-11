@@ -8,6 +8,7 @@ Currently user's in unity can change mesh vertices only in edit mode that too wi
 1. Generate mesh from predefined shapes.
 2. Change mesh vertices through game mode with mouse/touch input.
 3. Ability to change vertex positions of any custom mesh.
+4. Ability to save shapes locally
 
 ## Types of mesh that can be generated as of now
 1. Quad
@@ -16,5 +17,4 @@ Currently user's in unity can change mesh vertices only in edit mode that too wi
 
 ## Targets for the future
 1. Terrain Generation
-2. Ability to save shapes locally
-4. Buildings Generation
+2. Buildings Generation
